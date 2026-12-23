@@ -1,0 +1,31 @@
+name: Build unsigned IPA
+
+# Run from the Actions tab any time ("Run workflow" button), or automatically
+# on every push to main. Produces an unsigned WrapPin Standard IPA you can
+# hand to SideStore/AltStore/Sideloadly to sign and install.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -switch /Applications/Xcode_16.app/Contents/Developer || true
+
+      - name: Package unsigned Standard IPA
+        run: |
+          chmod +x scripts/package-ipa.sh
+          OUTPUT_DIR="${{ github.workspace }}/build-output" scripts/package-ipa.sh standard
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: WrapPin-Standard-unsigned
+          path: build-output/*.ipa
+          if-no-files-found: error

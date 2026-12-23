@@ -1,0 +1,260 @@
+import SwiftUI
+
+struct AboutWrapPinView: View {
+    @Environment(AppModel.self) private var appModel
+    var body: some View {
+        List {
+            appSummary
+            quickStart
+
+            Section("Choose a location") {
+                guideRow(
+                    "Search",
+                    symbol: "magnifyingglass",
+                    text: "Find a place by name or enter latitude and longitude. Choosing a result also clears the search ready for the next one."
+                )
+                guideRow(
+                    "Tap the map",
+                    symbol: "hand.tap",
+                    text: "Drop a precise pin anywhere on the map. The close button on its card clears that pin."
+                )
+                guideRow(
+                    "Favourite",
+                    symbol: "heart",
+                    text: "Save the selected place for quick use later. Favourites can be renamed, reordered or removed from the saved-locations screen."
+                )
+                guideRow(
+                    "Favourites & history",
+                    symbol: "list.bullet.rectangle",
+                    text: "Open saved favourites and recently used locations. Swipe an item to remove it."
+                )
+            }
+
+            Section("Map controls") {
+                guideRow(
+                    "Current location",
+                    symbol: "location.fill",
+                    text: "Fly back to this iPhone’s real location and return the map to north-up."
+                )
+                guideRow(
+                    "Compass",
+                    symbol: "safari",
+                    text: "Appears when the map is rotated. It shows the map heading; tap it to face north again."
+                )
+                guideRow(
+                    "Connection status",
+                    symbol: "circle.fill",
+                    text: "Shows whether WrapPin is ready, connecting or active. Tap it for pairing and connection details."
+                )
+                guideRow(
+                    "Settings",
+                    symbol: "gearshape.fill",
+                    text: "Change appearance and map style, check the connection, manage pairing and view app information."
+                )
+            }
+
+            Section("Location control") {
+                guideRow(
+                    "Start Location",
+                    symbol: "location.fill",
+                    text: appModel.usesBuiltInTunnel
+                        ? "Start reporting the selected place. WrapPin starts its built-in tunnel automatically."
+                        : "Start reporting the selected place as this iPhone’s location. \(appModel.tunnelHandoffApp.title) must be connected."
+                )
+                guideRow(
+                    "Update Location",
+                    symbol: "arrow.triangle.2.circlepath",
+                    text: "Move an active location session to a newly selected place without restarting the whole connection flow."
+                )
+                guideRow(
+                    "Stop & Restore",
+                    symbol: "location.slash.fill",
+                    text: "Confirm before ending the active session and restoring this iPhone’s real location."
+                )
+                guideRow(
+                    "Mobile-data guidance",
+                    symbol: "antenna.radiowaves.left.and.right",
+                    text: "When using mobile data, temporarily turn it off when asked. WrapPin continues automatically once the local connection is available, and tells you when data can go back on."
+                )
+                guideRow(
+                    "Interrupted-session recovery",
+                    symbol: "arrow.trianglehead.2.clockwise.rotate.90",
+                    text: "If WrapPin did not receive a normal end signal, the next launch offers to resume, reconnect briefly to restore the real location, or confirm that it is already back."
+                )
+            }
+
+            Section("Walking routes") {
+                guideRow(
+                    "Preview Walk",
+                    symbol: "figure.walk",
+                    text: "Ask Apple Maps for walking routes from your current point to the selected destination before anything starts. When there are several, choose one on the card or tap it on the map."
+                )
+                guideRow(
+                    "Walking pace",
+                    symbol: "speedometer",
+                    text: "Choose how quickly the simulated location moves along the route."
+                )
+                guideRow(
+                    "Start Walking",
+                    symbol: "figure.walk.motion",
+                    text: "Begin moving the reported location along the previewed route. The walk can continue while you use another app."
+                )
+                guideRow(
+                    "Pause or Resume",
+                    symbol: "pause.fill",
+                    text: "Hold the current point on the route, then continue from exactly where it paused."
+                )
+                guideRow(
+                    "Walk Route Back",
+                    symbol: "arrow.uturn.backward",
+                    text: "After arrival, reverse the journey and walk back along the route."
+                )
+                guideRow(
+                    "New Location",
+                    symbol: "mappin.and.ellipse",
+                    text: "Keep the active session and return to the map so you can choose another destination."
+                )
+                guideRow(
+                    "Stop & Restore",
+                    symbol: "stop.fill",
+                    text: "Stop walking, clear the route and restore the real location. A confirmation helps prevent accidental stops."
+                )
+            }
+
+            Section("Driving routes") {
+                guideRow(
+                    "Preview Drive",
+                    symbol: "car.fill",
+                    text: "Ask Apple Maps for road routes before starting a simulated drive. When there are several, choose one on the card or tap it on the map."
+                )
+                guideRow(
+                    "Simulated speed",
+                    symbol: "speedometer",
+                    text: "Set a constant speed from 5 to 240 km/h. Travel time uses this speed, not live traffic."
+                )
+                guideRow(
+                    "Stop & Restore",
+                    symbol: "stop.fill",
+                    text: "End the route and confirm that this iPhone's real location has returned."
+                )
+            }
+
+            Section("Setup & support") {
+                guideRow(
+                    "Pairing & Connection",
+                    symbol: "iphone.and.arrow.forward",
+                    text: appModel.usesBuiltInTunnel
+                        ? "Pair this iPhone once so WrapPin can identify it through its built-in tunnel."
+                        : "Pair this iPhone once so WrapPin can identify it through \(appModel.tunnelHandoffApp.title)."
+                )
+                guideRow(
+                    "Connection Health",
+                    symbol: "stethoscope",
+                    text: "Check pairing and the local connection without changing your location. You can also share a readable diagnostics report."
+                )
+                guideRow(
+                    "Replay Introduction",
+                    symbol: "sparkles",
+                    text: "View onboarding again without deleting your pairing, favourites, history or preferences."
+                )
+                guideRow(
+                    "Reset WrapPin",
+                    symbol: "arrow.counterclockwise",
+                    text: "Erase the pairing record and all saved app choices, then return to onboarding. Existing VPN configurations remain in iOS Settings."
+                )
+            }
+        }
+        .navigationTitle("About WrapPin")
+        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var appSummary: some View {
+        Section {
+            VStack(spacing: 14) {
+                Image("AppLogo")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 74, height: 74)
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .accessibilityHidden(true)
+
+                VStack(spacing: 5) {
+                    Text("WrapPin")
+                        .font(.title2.bold())
+
+                    Text("Choose, test and move this iPhone’s reported location from one clean map.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 12)
+            .accessibilityElement(children: .combine)
+        }
+    }
+
+    private var quickStart: some View {
+        Section {
+            stepRow(1, "Pair this iPhone once.")
+            if appModel.usesBuiltInTunnel {
+                stepRow(2, "Allow WrapPin's built-in VPN when prompted.")
+            } else {
+                stepRow(2, "Connect \(appModel.tunnelHandoffApp.title).")
+            }
+            stepRow(3, "Search, choose or drop a location.")
+            stepRow(4, "Start a fixed location or preview a walking or driving route.")
+        } header: {
+            Text("How it works")
+        } footer: {
+            Text("WrapPin is intended for location-based app development and testing on your own device.")
+        }
+    }
+
+    private func stepRow(_ number: Int, _ text: LocalizedStringKey) -> some View {
+        HStack(spacing: 12) {
+            Text("\(number)")
+                .font(.caption.bold())
+                .foregroundStyle(.white)
+                .frame(width: 24, height: 24)
+                .background(Color.accentColor, in: Circle())
+
+            Text(text)
+                .font(.subheadline)
+        }
+        .padding(.vertical, 2)
+        .accessibilityElement(children: .combine)
+    }
+
+    private func guideRow(
+        _ title: LocalizedStringKey,
+        symbol: String,
+        text: LocalizedStringKey
+    ) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: symbol)
+                .font(.body.weight(.semibold))
+                .foregroundStyle(.accentColor)
+                .frame(width: 26, height: 24)
+                .accessibilityHidden(true)
+
+            VStack(alignment: .leading, spacing: 3) {
+                Text(title)
+                    .font(.subheadline.weight(.semibold))
+
+                Text(text)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.vertical, 3)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+#Preview {
+    NavigationStack {
+        AboutWrapPinView()
+    }
+}

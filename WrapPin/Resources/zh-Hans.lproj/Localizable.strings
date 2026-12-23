@@ -1,0 +1,1008 @@
+/* General */
+"Done" = "完成";
+"Cancel" = "取消";
+"Continue" = "继续";
+"Try Again" = "重试";
+"OK" = "好";
+"None" = "无";
+"Unknown" = "未知";
+"Ready" = "已就绪";
+"Active" = "模拟定位中";
+"Problem" = "异常";
+"Failed" = "失败";
+"Passed" = "通过";
+"Checking" = "正在检查";
+"Connecting" = "正在连接";
+"Not paired" = "未配对";
+"Set up iPhone" = "设置本机";
+"Connecting…" = "正在连接…";
+"Session active" = "模拟定位中";
+"Connection error" = "连接错误";
+
+/* Connection stages */
+"Idle" = "空闲";
+"Checking network" = "正在检查网络";
+"Opening LocalDevVPN" = "正在打开 LocalDevVPN";
+"Discovering this iPhone" = "正在发现这台 iPhone";
+"Verifying paired device" = "正在验证已配对设备";
+"Waiting for system resources" = "正在等待系统资源";
+"Opening secure session" = "正在建立安全会话";
+"Location session active" = "模拟定位中";
+"Restoring real location" = "正在恢复真实位置";
+"Connection failed" = "连接失败";
+"Discovered automatically" = "已自动发现";
+"Default address fallback" = "使用默认备用地址";
+
+/* Settings */
+"Settings" = "设置";
+"Appearance" = "外观";
+"Theme" = "主题";
+"Map Style" = "地图样式";
+"Device" = "设备";
+"Privacy" = "隐私";
+"About" = "关于";
+"Connection Health" = "连接检测";
+"Pairing & Connection" = "设备连接";
+"Share Anonymous Usage Statistics" = "发送匿名使用统计";
+"What Is Shared" = "分享哪些数据";
+"About WrapPin" = "关于 WrapPin";
+"Version" = "版本";
+"Build" = "构建号";
+"Built" = "构建时间";
+"Replay Introduction" = "重新查看介绍";
+"Reset WrapPin" = "重置 WrapPin";
+"Reset WrapPin?" = "要重置 WrapPin 吗？";
+"Reset App" = "重置 App";
+"Reset could not finish" = "无法完成重置";
+"Your pairing record and local choices will be removed. You will return to the welcome screen." = "配对记录和本地设置将被删除，然后返回欢迎页。";
+"This clears the pairing record and local app settings, then shows onboarding again. It does not remove or change LocalDevVPN." = "这会清除配对记录和本地设置，然后重新显示引导。不会删除或更改 LocalDevVPN。";
+"Optional and off by default. Helps estimate activity from participating installations. Locations, searches and pairing data are never included." = "此功能可选且默认关闭，仅用于了解参与用户的使用情况，不包含位置、搜索和配对数据。";
+
+/* Device setup */
+"Device Setup" = "设备连接";
+"Pair This iPhone" = "配对这台 iPhone";
+"Cancel Pairing" = "取消配对";
+"Import Existing File" = "导入现有文件";
+"Replace Pairing File" = "替换配对文件";
+"Remove Pairing" = "移除配对";
+"Remove this pairing record?" = "要移除这份配对记录吗？";
+"Fingerprint" = "指纹";
+"Added" = "添加时间";
+"Preparing a secure pairing session…" = "正在准备安全配对会话…";
+"Finish in Settings" = "请前往系统设置完成";
+"Open Settings › Privacy & Security › Developer Mode." = "打开“设置 › 隐私与安全性 › 开发者模式”。";
+"Tap Pair with WrapPin." = "轻点“与 WrapPin 配对”。";
+"Use the code shown here when iOS asks for it." = "iOS 要求输入代码时，请使用此处显示的代码。";
+"Enter this code in Settings" = "在系统设置中输入此代码";
+"The code is generated on this iPhone and expires with this pairing attempt." = "该代码在本机生成，并会随本次配对尝试结束而失效。";
+"Securing the pairing record in Keychain…" = "正在将配对记录安全存入钥匙串…";
+"Stopping pairing…" = "正在停止配对…";
+"Before connecting" = "连接前的准备";
+"Stored securely" = "已安全存储";
+"On-device pairing needs your physical iPhone." = "本机配对需要使用真实 iPhone。";
+"Pair this iPhone here, or import its existing RPPairing file." = "在此配对这台 iPhone，或导入它现有的 RPPairing 文件。";
+"Install %@ and switch it on." = "安装 %@ 并开启隧道。";
+"Keep Developer Mode enabled on the iPhone." = "保持 iPhone 的开发者模式已开启。";
+"Step %@. %@" = "第 %1$@ 步：%2$@";
+"Pairing code %@" = "配对码 %@";
+"New on-device pairing is available on iOS 27. The simulator can test the screen, but Apple only exposes the real handshake on a physical iPhone." = "iOS 27 支持新的本机配对流程。模拟器只能测试界面，真实配对必须在实体 iPhone 上完成。";
+"The pairing record is generated or checked on this iPhone, then stored only in its Keychain. WrapPin does not upload it." = "配对记录会在这台 iPhone 上生成或验证，随后仅存入本机钥匙串。WrapPin 不会上传它。";
+
+/* Main location controls */
+"Search places or coordinates" = "搜索地点或输入坐标";
+"Choose a location" = "选择位置";
+"Search above or tap anywhere on the map." = "在上方搜索，或轻点地图上的任意位置。";
+"Start Location" = "开始模拟定位";
+"Stop Location" = "停止并恢复真实位置";
+"Update Location" = "更换模拟位置";
+"Starting Location…" = "正在启动定位…";
+"Stopping Location…" = "正在恢复真实位置…";
+"Finding This iPhone…" = "正在查找这台 iPhone…";
+"Opening LocalDevVPN…" = "正在打开 LocalDevVPN…";
+"Preview Walking Route" = "预览步行路线";
+"Planning Walking Route…" = "正在规划步行路线…";
+"Get LocalDevVPN" = "安装 LocalDevVPN";
+"Clear search" = "清除搜索";
+"Dismiss keyboard" = "收起键盘";
+"Add to favourites" = "添加到收藏";
+"Remove from favourites" = "从收藏中移除";
+"Clear selected location" = "清除已选位置";
+"Start when ready. Stop restores this iPhone's real location." = "准备好后即可开始。停止后会恢复这台 iPhone 的真实位置。";
+"Pair this iPhone before starting location control." = "开始位置控制前，请先配对这台 iPhone。";
+"WrapPin will return automatically after the tunnel starts." = "隧道启动后，WrapPin 会自动返回。";
+"Finding the paired iPhone through the private local tunnel." = "正在通过本地私有隧道查找已配对的 iPhone。";
+"Opening the secure location session." = "正在建立安全定位会话。";
+"Currently using %@. Update to move to %@." = "当前使用 %@。更新后将移动到 %@。";
+"This iPhone is using %@. Stop to restore its real location." = "这台 iPhone 当前使用 %@。停止后将恢复真实位置。";
+"Restoring this iPhone's real location." = "正在恢复这台 iPhone 的真实位置。";
+
+/* Pairing status */
+"Preparing pairing" = "正在准备配对";
+"Ready in Settings" = "请在系统设置中继续";
+"Pairing code ready" = "配对码已生成";
+"Finishing pairing" = "正在完成配对";
+"Stopping pairing" = "正在停止配对";
+"Pairing problem" = "配对异常";
+"Checking this iPhone" = "正在检查这台 iPhone";
+"Checking pairing file" = "正在检查配对文件";
+"Pairing required" = "需要配对";
+"Pairing file ready" = "配对文件已就绪";
+"Starting a private session on this iPhone." = "正在这台 iPhone 上启动私有会话。";
+"WrapPin is visible to the iOS pairing screen." = "iOS 配对页面现在可以发现 WrapPin。";
+"Enter the six-digit code in Settings to confirm." = "请在系统设置中输入六位数配对码完成确认。";
+"The handshake worked. Saving its keys securely." = "握手已成功，正在安全保存密钥。";
+"Closing the local session and advertisement." = "正在关闭本地会话和广播。";
+"Looking for a securely stored pairing record." = "正在查找安全存储的配对记录。";
+"Validating the record and its keys." = "正在验证配对记录及密钥。";
+"Create the pairing securely on this iPhone, or import an existing file." = "可在这台 iPhone 上安全创建配对，或导入现有配对文件。";
+"Connect your physical iPhone to create the pairing, or import an existing file." = "请连接实体 iPhone 创建配对，或导入现有配对文件。";
+"WrapPin can use this record when the %@ tunnel is connected." = "%@ 隧道连接后，WrapPin 即可使用这份配对记录。";
+
+/* Mobile data guidance */
+"Still Connecting" = "仍在连接";
+"Turn Mobile Data Off" = "请暂时关闭蜂窝网络";
+"Turn Mobile Data Back On" = "现在可以重新开启蜂窝网络";
+"Open LocalDevVPN" = "打开 LocalDevVPN";
+"I'm Using Mobile Data" = "我正在使用蜂窝网络";
+"Detecting this iPhone…" = "正在检测这台 iPhone…";
+"Location is active" = "模拟定位已启用";
+"If you're on Wi‑Fi, make sure LocalDevVPN says Connected, then try again. Choose mobile data only when you're actually using 4G or 5G." = "如果正在使用 Wi-Fi，请确认 LocalDevVPN 显示已连接，然后重试。只有当前确实使用 4G/5G 时才选择蜂窝网络流程。";
+"Make sure LocalDevVPN is connected, switch mobile data off briefly, then return to WrapPin." = "请确认 LocalDevVPN 已连接，暂时关闭蜂窝网络，然后返回 WrapPin。";
+"The secure location session is ready. You can restore mobile data now; spoofing will continue over 5G." = "安全定位会话已就绪。现在可以恢复蜂窝网络，模拟定位会继续保持。";
+
+/* Diagnostics */
+"Connection Stage" = "当前阶段";
+"Device Address" = "设备地址";
+"Location Session" = "定位会话";
+"Pairing" = "配对";
+"Current Location" = "当前位置";
+"Place" = "地点";
+"Coordinates" = "坐标";
+"Area" = "区域";
+"Run Connection Check" = "运行连接检查";
+"Connection Check" = "连接检查";
+"Last checked" = "上次检查";
+"Last session error" = "上次会话错误";
+"Check LocalDevVPN, then run the connection check or try starting the location again." = "请检查 LocalDevVPN，然后运行连接检查，或重新启动模拟定位。";
+"Share Diagnostics" = "分享诊断信息";
+"Open LocalDevVPN in App Store" = "在 App Store 中打开 LocalDevVPN";
+"Connected" = "已连接";
+"Not checked" = "未检查";
+"Reachable" = "可连接";
+"Not reachable" = "无法连接";
+"Inactive" = "未启用";
+"Finding this iPhone" = "正在查找这台 iPhone";
+"Stopping" = "正在停止";
+"Not resolved" = "未解析";
+"Not run" = "未运行";
+"Running" = "正在运行";
+
+/* Appearance values */
+"Auto" = "跟随系统";
+"Light" = "浅色";
+"Dark" = "深色";
+"Standard" = "标准";
+"Satellite" = "卫星";
+"Hybrid" = "混合";
+
+/* Error messages used by the session coordinator */
+"A real iPhone is required to start a location session." = "启动定位会话需要使用真实 iPhone。";
+"WrapPin could not update the active location." = "WrapPin 无法更新当前位置。";
+"Install LocalDevVPN before starting a location session." = "请先安装 LocalDevVPN，再启动定位会话。";
+"WrapPin could not prepare the selected location." = "WrapPin 无法准备已选位置。";
+"iOS could not prepare the location session. Close WrapPin, reopen it, and try again." = "iOS 无法准备定位会话。请完全关闭 WrapPin，重新打开后再试。";
+"WrapPin lost the location session details." = "WrapPin 丢失了定位会话信息。";
+"WrapPin could not start its location engine." = "WrapPin 无法启动定位引擎。";
+"The paired iPhone was announced, but its LocalDevVPN address was not reachable. Reconnect LocalDevVPN and check its device and tunnel IP settings." = "已发现配对的 iPhone，但无法连接其 LocalDevVPN 地址。请重连 LocalDevVPN，并检查设备 IP 和隧道 IP 设置。";
+"WrapPin found an outdated device announcement. Toggle LocalDevVPN off and on, then try again." = "WrapPin 发现了过期的设备广播。请关闭再开启 LocalDevVPN，然后重试。";
+"WrapPin found an outdated device announcement. Restart the selected tunnel and try again." = "WrapPin 发现了过期的设备广播。请重启所选隧道后重试。";
+"WrapPin could not find this iPhone through the device tunnel. Check the selected tunnel and try again." = "WrapPin 无法通过设备隧道找到这台 iPhone。请检查所选隧道后重试。";
+"Local Network access is required to find this iPhone." = "需要本地网络权限才能查找这台 iPhone。";
+
+/* Connection diagnostics */
+"This iPhone is not paired. Open Pairing & Connection and pair it first." = "这台 iPhone 尚未配对。请先打开“配对与连接”完成配对。";
+"The secure location session is active and responding." = "安全定位会话正在运行且响应正常。";
+"WrapPin is already changing the connection. Let it finish, then run the check again." = "WrapPin 正在调整连接。请等待完成后再次检查。";
+"LocalDevVPN reachability can only be checked on a physical iPhone." = "LocalDevVPN 连通性只能在实体 iPhone 上检查。";
+"LocalDevVPN is visible, but its device announcement does not match the paired iPhone. Toggle LocalDevVPN off and on, then try again." = "已发现 LocalDevVPN，但设备广播与已配对 iPhone 不匹配。请关闭再开启 LocalDevVPN，然后重试。";
+"This iPhone was not reachable through LocalDevVPN. Check that the tunnel is connected. On mobile data, switch data off briefly and run the check again." = "无法通过 LocalDevVPN 连接这台 iPhone。请确认隧道已连接；如果正在使用蜂窝网络，请暂时关闭蜂窝数据后再次检查。";
+"The pairing record is valid and this iPhone is reachable through LocalDevVPN." = "配对记录有效，且可通过 LocalDevVPN 连接这台 iPhone。";
+"Local Network access is unavailable. Allow it in iPhone Settings, then try again." = "本地网络权限不可用。请在 iPhone 系统设置中允许后重试。";
+
+/* Pairing failures */
+"iOS could not register the secure pairing task. Close WrapPin, reopen it, and try again." = "iOS 无法注册安全配对任务。请完全关闭 WrapPin，重新打开后重试。";
+"iOS could not keep pairing active in the background. Keep WrapPin open and try again." = "iOS 无法在后台保持配对任务。请保持 WrapPin 在前台并重试。";
+"Pairing took too long. Return to WrapPin and try again." = "配对超时。请返回 WrapPin 后重试。";
+"Pairing took too long. Please try again." = "配对超时，请重试。";
+"Local Network access is required. Enable it in Settings › Apps › WrapPin, then try again." = "需要本地网络权限。请在“设置 › App › WrapPin”中开启后重试。";
+"WrapPin could not securely store the new pairing." = "WrapPin 无法安全保存新的配对记录。";
+"The code was not accepted. Start pairing again and enter the new code." = "配对码未被接受。请重新开始配对并输入新代码。";
+"The iPhone ended the pairing connection. Start pairing again when you are ready." = "iPhone 已结束配对连接。准备好后请重新开始配对。";
+"The iPhone could not finish pairing. Please try again." = "iPhone 无法完成配对，请重试。";
+"Please try again." = "请重试。";
+
+/* Native session failures */
+"That location is outside the valid coordinate range." = "该位置超出有效坐标范围。";
+"WrapPin could not start its device session." = "WrapPin 无法启动设备会话。";
+"The location session stopped unexpectedly." = "定位会话意外停止。";
+"WrapPin could not identify this iPhone's pairing service." = "WrapPin 无法识别这台 iPhone 的配对服务。";
+"The saved pairing record could not be read." = "无法读取已保存的配对记录。";
+"The saved pairing record is missing its device identity." = "已保存的配对记录缺少设备标识。";
+"The discovered device did not match the paired iPhone." = "发现的设备与已配对 iPhone 不匹配。";
+"The device tunnel returned an invalid device address." = "设备隧道返回了无效的设备地址。";
+"The device tunnel did not make the iPhone connection available in time." = "设备隧道未能及时建立 iPhone 连接。";
+"WrapPin could not reach the iPhone through the device tunnel." = "WrapPin 无法通过设备隧道连接 iPhone。";
+"The paired iPhone did not respond in time." = "已配对的 iPhone 未及时响应。";
+"The iPhone rejected the saved pairing session." = "iPhone 拒绝了已保存的配对会话。";
+"Pairing verification took too long." = "配对验证超时。";
+"The saved pairing is no longer valid. Reset Device Setup and pair again." = "已保存的配对已失效。请重置设备设置并重新配对。";
+"The iPhone did not create its secure tunnel in time." = "iPhone 未能及时创建安全隧道。";
+"The iPhone could not create its secure tunnel." = "iPhone 无法创建安全隧道。";
+"The device tunnel did not open the secure connection in time." = "设备隧道未能及时打开安全连接。";
+"WrapPin could not open the secure device tunnel." = "WrapPin 无法打开安全设备隧道。";
+"The encrypted device tunnel took too long to start." = "加密设备隧道启动超时。";
+"WrapPin could not secure the device tunnel." = "WrapPin 无法完成设备隧道的安全配置。";
+"The iPhone returned an invalid tunnel address." = "iPhone 返回了无效的隧道地址。";
+"The iPhone returned an invalid service address." = "iPhone 返回了无效的服务地址。";
+"The iPhone's service directory took too long to respond." = "iPhone 服务目录响应超时。";
+"WrapPin could not open the iPhone's service directory." = "WrapPin 无法打开 iPhone 服务目录。";
+"The iPhone's service handshake took too long." = "iPhone 服务握手超时。";
+"WrapPin could not complete the iPhone service handshake." = "WrapPin 无法完成 iPhone 服务握手。";
+"The location service took too long to open." = "定位服务打开超时。";
+"The iPhone did not make its location service available." = "iPhone 未提供定位服务。";
+"The location service did not become ready in time." = "定位服务未能及时就绪。";
+"The iPhone's location service did not become ready." = "iPhone 定位服务未就绪。";
+"The location controls took too long to open." = "定位控制打开超时。";
+"WrapPin could not open the iPhone's location controls." = "WrapPin 无法打开 iPhone 定位控制。";
+"The iPhone did not accept the selected location." = "iPhone 未接受所选位置。";
+"The iPhone ended the active location session." = "iPhone 结束了当前定位会话。";
+"The iPhone could not start the location session." = "iPhone 无法启动定位会话。";
+
+/* Onboarding */
+"WRAPPIN" = "WrapPin";
+"WrapPin" = "WrapPin";
+"Close introduction" = "关闭使用介绍";
+"Page %lld of %lld" = "第 %lld 页，共 %lld 页";
+"Set Up This iPhone" = "开始设置本机";
+"Welcome to WrapPin" = "欢迎使用 WrapPin";
+"Search for a place or tap the map, then start a fixed location or preview a walking route." = "搜索地点或轻点地图，即可模拟固定位置，也可以先预览步行路线。";
+"Finish setup first" = "使用前先完成准备";
+"Complete these steps once before starting a simulated location." = "首次使用前完成以下三项准备。";
+"These steps are required before WrapPin can change this iPhone's reported location." = "完成以下准备后，WrapPin 才能修改本机报告的位置。";
+"These steps are required before WrapPin can change this iPhone’s reported location." = "完成以下准备后，WrapPin 才能修改本机报告的位置。";
+"Enable Developer Mode" = "开启开发者模式";
+"Open Settings, then go to Privacy & Security > Developer Mode." = "打开“设置”，进入“隐私与安全性”>“开发者模式”。";
+"Install LocalDevVPN" = "安装 LocalDevVPN";
+"Install and connect %@" = "安装并连接 %@";
+"Keep its local tunnel connected while starting a location." = "开始模拟定位时，请保持本地隧道已连接。";
+"Connect its local tunnel before starting a location." = "开始模拟定位前，请先连接本地隧道。";
+"Pair this iPhone" = "配对本机";
+"The next screen will guide you through the private on-device pairing." = "下一页会引导你完成仅限本机的私密配对。";
+"We'll guide you through pairing on the next screen." = "下一页会引导你完成本机配对。";
+"Private by design" = "数据留在本机";
+"Choose whether to help improve WrapPin with anonymous activity counts. Sharing starts only if you switch it on and can be changed later in Settings." = "你可以选择是否发送匿名使用统计。此功能默认关闭，之后也能随时在“设置”中更改。";
+"Off by default. Never includes locations, searches, routes, pairing data or personal information." = "默认关闭，不会包含位置、搜索、路线、配对数据或个人信息。";
+
+/* Main interface and accessibility */
+"Opens device pairing setup" = "打开设备连接设置";
+"Favourites and history" = "收藏与历史记录";
+"Required before location control" = "开始模拟定位前需要完成";
+"Return map to north" = "将地图转回正北";
+"Show my current location" = "显示我的真实位置";
+"N" = "北";
+"E" = "东";
+"S" = "南";
+"W" = "西";
+"Connection status: %@" = "连接状态：%@";
+"Stop & Restore" = "停止模拟并恢复";
+"Keep Simulated Location" = "继续保持模拟定位";
+"Stop the simulated location and restore your real location?" = "要停止模拟并恢复真实位置吗？";
+"WrapPin will end the simulated location and restore this iPhone's real location." = "WrapPin 将停止模拟定位，并恢复本机的真实位置。";
+"This iPhone is using %@. Stop & Restore ends the simulation and restores its real location." = "本机当前模拟在 %@。停止后将恢复真实位置。";
+"Restoring this iPhone's real location. Keep WrapPin open until this finishes." = "正在恢复本机的真实位置，请保持 WrapPin 在前台。";
+"Restoring Real Location…" = "正在恢复真实位置…";
+"Location Simulation Stopped" = "模拟定位已停止";
+"Location simulation stopped. Waiting for a fresh location from this iPhone." = "模拟定位已停止，正在等待本机获取新的真实位置。";
+"Waiting for a fresh location from this iPhone. Other apps may also take time to update…" = "正在等待本机获取新的真实位置，其他 App 也可能需要一点时间更新…";
+
+/* Saved places */
+"Delete" = "删除";
+"Rename" = "重命名";
+"Clear" = "清空";
+"Save" = "保存";
+"Edit" = "编辑";
+"Favourites" = "收藏";
+"History" = "历史记录";
+"Saved Places" = "收藏与历史";
+"Tap Edit to rearrange favourites." = "轻点“编辑”可调整收藏顺序。";
+"Rename Favourite" = "重命名收藏";
+"Favourite name" = "收藏名称";
+"Give this saved place a name that is easy to recognise." = "给这个地点起一个容易辨认的名称。";
+"Reorder favourites" = "调整收藏顺序";
+"Selects this location" = "选择此位置";
+"Tap the heart on any selected place to save it." = "选择地点后，轻点爱心即可收藏。";
+"Places you use will appear here." = "使用过的地点会显示在这里。";
+"Clear all favourites?" = "要清空全部收藏吗？";
+"Clear location history?" = "要清空位置历史记录吗？";
+"Clear saved places?" = "要清空保存的地点吗？";
+"Clear Favourites" = "清空收藏";
+"Clear History" = "清空历史记录";
+"Every favourite will be removed. Your history will be kept." = "所有收藏都会被删除，历史记录会保留。";
+"Every recently used location will be removed. Your favourites will be kept." = "所有最近使用的位置都会被删除，收藏会保留。";
+"This cannot be undone." = "此操作无法撤销。";
+"Dismisses the keyboard" = "收起键盘";
+
+/* Walking routes */
+"Relaxed" = "慢速";
+"Normal" = "正常";
+"Brisk" = "快速";
+"Preview Walk" = "预览步行";
+"Preview Drive" = "预览驾车";
+"Search for a place or tap the map, then start a fixed location or preview a walking or driving route." = "搜索地点或轻点地图，即可模拟固定位置，也可以先预览步行或驾车路线。";
+"Fixed, walking or driving session started" = "开始固定位置、步行或驾车模拟";
+"Ask Apple Maps for road routes before starting a simulated drive. When there are several, choose one on the card or tap it on the map." = "开始前先通过 Apple 地图规划驾车路线。有多条路线时，可在卡片上选择，或直接轻点地图上的路线。";
+"Route %lld, %@, %@" = "路线 %1$lld，%2$@，%3$@";
+"Set a constant speed from 5 to 240 km/h. Travel time uses this speed, not live traffic." = "可设置 5–240 公里/小时的匀速模拟速度。预计用时按所选速度计算，不代表实时路况。";
+"End the route and confirm that this iPhone's real location has returned." = "结束路线模拟后，确认本机真实位置已恢复。";
+"Start a fixed location or preview a walking or driving route." = "开始固定位置模拟，或先预览步行、驾车路线。";
+"Driving route" = "驾车路线";
+"Driving routes" = "驾车路线";
+"Simulated route location" = "模拟路线位置";
+"Current simulated target" = "当前模拟目标";
+"Show simulated target" = "查看模拟位置";
+"Precision selection" = "精确选点";
+"Crosshair coordinates" = "准星坐标";
+"Confirm selection" = "确认选点";
+"Map joystick" = "地图摇杆";
+"Move up" = "向上微调";
+"Move down" = "向下微调";
+"Move left" = "向左微调";
+"Move right" = "向右微调";
+"Follow simulated car" = "跟随模拟车辆";
+"Show whole route" = "查看整条路线";
+"Simulated speed" = "模拟速度";
+"Simulated driving speed" = "模拟驾车速度";
+"Constant route speed · 5–240 km/h" = "匀速沿路线移动 · 5–240 公里/小时";
+"%lld km/h" = "%lld 公里/小时";
+"Travel time" = "预计用时";
+"Paused" = "已暂停";
+"Start Driving" = "开始模拟驾车";
+"Starting driving session…" = "正在启动模拟驾车…";
+"Preparing drive" = "正在准备驾车路线";
+"Driving" = "驾车中";
+"Drive paused" = "驾车已暂停";
+"Ending route" = "正在结束路线模拟";
+"Route unavailable" = "路线模拟不可用";
+"Stop route and restore real location" = "停止路线模拟并恢复真实位置";
+"Stop the route and restore this iPhone's real location?" = "要停止路线模拟并恢复本机真实位置吗？";
+"WrapPin will end the simulated route and restore your real location. Your route progress will be reset." = "WrapPin 将结束路线模拟并恢复真实位置，当前进度会被清除。";
+"Pair this iPhone before starting a route session." = "开始路线模拟前，请先配对本机。";
+"The active location session ended before the route finished." = "路线模拟尚未结束，定位连接已中断。";
+"Your simulated location will stay here until you resume the route." = "暂停期间模拟位置会停在这里，继续后再沿路线移动。";
+"Keep WrapPin running. You can use other apps while the route continues." = "请保持 WrapPin 运行；路线模拟期间可以切换到其他 App。";
+"This route does not contain enough detail to simulate movement." = "这条路线的细节不足，无法模拟移动。";
+"No driving route was found for this destination." = "没有找到前往该地点的驾车路线。";
+"Driving directions are unavailable. Check Location access and your internet connection, then try again." = "暂时无法规划驾车路线。请检查定位权限和网络后重试。";
+"The remaining route could not be prepared." = "无法恢复剩余路线，请重新规划。";
+"WrapPin could not start the route session." = "无法启动路线模拟，请重试。";
+"WrapPin could not follow this route." = "无法继续沿当前路线模拟移动。";
+"WrapPin will reconnect only long enough to clear the simulated location. It will not start a new route session." = "WrapPin 只会短暂重连并清除模拟位置，不会启动新的路线任务。";
+"WrapPin closed before it could confirm that the simulated drive to %@ ended. Continue from the last saved point or restore this iPhone's real location." = "WrapPin 关闭前未能确认前往 %@ 的模拟驾车已结束。可从上次保存的位置继续，或恢复本机真实位置。";
+"Resume Driving" = "继续模拟驾车";
+"Walking to %@" = "步行前往 %@";
+"Driving to %@" = "驾车前往 %@";
+"%lld%% complete" = "已完成 %lld%%";
+"Walking pace" = "步行速度";
+"Custom walking speed" = "自定义步行速度";
+"Walking speed" = "步行时速";
+"Constant route speed · 1–12 km/h" = "匀速沿路线移动 · 1–12 公里/小时";
+"%.1f km/h" = "%.1f 公里/小时";
+"Remaining" = "剩余";
+"Distance" = "距离";
+"Status" = "状态";
+"Walking" = "步行中";
+"Arrive" = "预计到达";
+"Start Walking" = "开始模拟步行";
+"Starting walking session…" = "正在启动模拟步行…";
+"Resume" = "继续";
+"Pause" = "暂停";
+"Walk Route Back" = "沿原路线返回";
+"New Location" = "选择新位置";
+"Walking route" = "步行路线";
+"Preparing walk" = "正在准备步行路线";
+"Walk paused" = "步行已暂停";
+"Arrived" = "已到达";
+"Ending walk" = "正在结束步行";
+"Walking unavailable" = "步行模拟不可用";
+"Current Location to %@" = "从当前位置前往 %@";
+"Heading to %@ · %lld%%" = "正在前往 %@ · %lld%%";
+"Location active at %@" = "当前模拟位置：%@";
+"Restoring this iPhone's real location" = "正在恢复本机真实位置";
+"Complete" = "已完成";
+"Now" = "现在";
+"%lld min" = "%lld 分钟";
+"%lld hr" = "%lld 小时";
+"%lld hr %lld min" = "%lld 小时 %lld 分钟";
+"Route Start" = "路线起点";
+"Starting point for %@" = "前往 %@ 的起点";
+"Your location will move along this route at the selected pace." = "模拟位置会按所选速度沿路线移动。";
+"Pair this iPhone before starting a walking session." = "开始模拟步行前，请先配对本机。";
+"Follow the mobile-data guidance if it appears." = "如果出现蜂窝网络提示，请按页面说明操作。";
+"Keep WrapPin running. You can use other apps while the walk continues." = "请保持 WrapPin 运行；步行模拟期间可以切换到其他 App。";
+"Your spoofed location is being held here until you resume." = "模拟位置会停留在当前地点，直到你继续步行。";
+"The destination remains active until you stop and restore your real location." = "到达后仍会保持模拟位置，直到你停止并恢复真实位置。";
+"Keep WrapPin open until the real location has been restored." = "请保持 WrapPin 在前台，直到真实位置恢复。";
+"Close walking route" = "关闭步行路线";
+"Stop walking and restore real location" = "停止步行并恢复真实位置";
+"Stop and restore real location" = "停止模拟并恢复真实位置";
+"Stop walking and restore this iPhone's real location?" = "要停止模拟步行并恢复本机真实位置吗？";
+"WrapPin will end the simulated walk and restore your real location. Your route progress will be reset." = "WrapPin 将结束模拟步行并恢复真实位置，当前路线进度会被清除。";
+"This walking route does not contain enough detail to simulate movement." = "这条步行路线的细节不足，无法模拟移动。";
+"No walking route was found for this destination." = "没有找到前往该地点的步行路线。";
+"The remaining walking route could not be prepared." = "无法恢复剩余的步行路线，请重新规划。";
+"Walking directions are unavailable. Check Location access and your internet connection, then try again." = "暂时无法规划步行路线。请检查定位权限和网络后重试。";
+"WrapPin could not start the walking session." = "无法启动模拟步行，请重试。";
+"WrapPin could not follow this walking route." = "无法继续沿当前路线模拟步行。";
+"The active location session ended before the walk finished." = "模拟步行尚未结束，定位连接已中断。";
+
+/* Interrupted-session recovery */
+"Previous Session Interrupted" = "上次模拟定位意外中断";
+"Restore this iPhone's real location?" = "要恢复本机的真实位置吗？";
+"Restore Real Location" = "恢复真实位置";
+"Keep Recovery Options" = "暂不处理";
+"WrapPin will reconnect only long enough to clear the simulated location. It will not start a new location or walking session." = "WrapPin 只会短暂重连并清除模拟位置，不会启动新的定位或步行任务。";
+"Last saved point" = "上次保存的位置";
+"Last location" = "上次模拟位置";
+"Destination" = "目的地";
+"Last active" = "上次运行时间";
+"Restoring this iPhone's real location…" = "正在恢复本机真实位置…";
+"Preparing the route…" = "正在准备路线…";
+"Cancel Restoration" = "取消恢复";
+"My Real Location Is Already Back" = "真实位置已经恢复";
+"Pair this iPhone before resuming or restoring the session." = "继续或恢复真实位置前，请先配对本机。";
+"Restoring reconnects only long enough to clear the simulated location. Nothing starts automatically. Keep WrapPin open until it finishes." = "恢复操作只会短暂重连并清除模拟位置。请保持 WrapPin 在前台，等待操作完成。";
+"WrapPin closed before it could confirm that the simulated walk to %@ ended. Continue from the last saved point or restore this iPhone's real location." = "WrapPin 上次关闭时，未能确认前往 %@ 的模拟步行已经结束。你可以从上次保存的位置继续，也可以恢复本机真实位置。";
+"WrapPin closed before it could confirm that the simulated location at %@ ended. Choose what this iPhone should do next." = "WrapPin 上次关闭时，未能确认 %@ 的模拟定位已经结束。请选择继续模拟或恢复本机真实位置。";
+"Resume Walking" = "继续模拟步行";
+"Resume Location" = "继续模拟定位";
+"Pair this iPhone before restoring its real location." = "恢复真实位置前，请先配对本机。";
+"The saved pairing record is unavailable. Pair this iPhone again." = "已保存的配对记录不可用，请重新配对本机。";
+"WrapPin will need a new RPPairing file before it can connect again." = "再次连接前，需要为 WrapPin 生成新的 RPPairing 配对文件。";
+
+/* Connection help */
+"WrapPin has not found LocalDevVPN's device connection yet." = "尚未发现 LocalDevVPN 的本机连接。";
+"WrapPin should continue automatically. If it doesn't, tap Continue." = "连接恢复后会自动继续；如果没有反应，请轻点“继续”。";
+
+/* Settings, updates and feedback */
+"Updates" = "版本更新";
+"Check for Updates" = "检查更新";
+"Checking for Updates…" = "正在检查更新…";
+"A newer public release is available: %@." = "发现新版本：%@。";
+"You have the latest public release (%@)." = "当前已是最新公开版本（%@）。";
+"View public release %@" = "查看公开版本 %@";
+"You are using a newer local test build (%@ Build %@)." = "当前使用的是较新的本地测试版本（%@，构建 %@）。";
+"No public GitHub release has been published yet." = "GitHub 上暂时没有公开发布版本。";
+"Couldn’t check GitHub right now. Try again later." = "暂时无法连接 GitHub，请稍后重试。";
+"Feedback" = "反馈";
+"Community" = "社区";
+"View & Star on GitHub" = "在 GitHub 查看并 Star";
+"Report a Bug" = "反馈问题";
+"Request a Feature" = "功能建议";
+"Follow Me" = "关注我";
+"Star the repository if WrapPin helps you, or suggest an improvement. For pairing or connection problems, open Connection Health and use Copy Diagnostics. Never include pairing records, credentials or private locations." = "如果 WrapPin 对你有帮助，欢迎为仓库点个 Star，或提交改进建议。反馈配对或连接问题前，请先在“连接检测”中复制诊断信息；切勿提交配对记录、账号凭据或私人位置。";
+"GitHub may ask you to choose Bug Report or Feature Request first. For pairing or connection problems, open Connection Health and use Copy Diagnostics. Do not include pairing records, credentials or private locations." = "反馈连接问题时，请先在“连接检测”中复制诊断信息。不要提交配对记录、账号凭据或私人位置。";
+
+/* Connection diagnostics */
+"Importing" = "正在导入";
+"LocalDevVPN" = "LocalDevVPN";
+"Restoration" = "真实位置恢复";
+"Other VPNs" = "其他 VPN";
+"Help" = "帮助";
+"Support" = "获取帮助";
+"An inactive session means WrapPin's worker has ended. Other apps may need time to acquire a fresh real location." = "定位任务已结束，但其他 App 可能需要一些时间才能重新获取真实位置。";
+"This checks the saved pairing record and whether the paired iPhone is visible through LocalDevVPN. It never starts, changes, or stops your location." = "此检查只验证配对记录和 LocalDevVPN 连接，不会启动、修改或停止模拟定位。";
+"Copies a status-only report you can paste into a bug report. It never includes locations, searches, pairing records, PINs, device names or error text." = "复制一份仅包含连接状态的诊断报告，不含位置、搜索、配对记录、PIN、设备名称或错误原文。";
+"Another VPN may affect local device connections. If it is appropriate for your network, compare a test with that VPN paused. Keep LocalDevVPN enabled when starting a location session." = "其他 VPN 可能影响本机连接。排障时可以暂时停用其他 VPN，但启动模拟定位时必须保持 LocalDevVPN 已连接。";
+"WrapPin has not detected another VPN. This is a troubleshooting check, not a diagnosis; an iOS scheduler rejection happens before the pairing connection starts." = "未检测到其他 VPN。此结果仅用于排障；如果 iOS 在配对连接开始前拒绝任务，原因与 VPN 无关。";
+"Not requested" = "尚未请求";
+"Stop requested; awaiting device response" = "已请求停止，正在等待本机响应";
+"Stop not confirmed; real location unverified" = "未确认停止，真实位置尚未验证";
+"Stop command acknowledged; real location reacquisition unverified" = "已确认停止，正在等待重新获取真实位置";
+"Background Session" = "后台保持";
+"Waiting for permission" = "等待定位授权";
+"Starting" = "正在启动";
+"Location permission denied" = "定位权限已关闭";
+"Location access restricted" = "定位权限受限";
+"Location Services off" = "系统定位服务已关闭";
+"Background mode missing" = "缺少后台定位配置";
+"Temporarily unavailable" = "暂时无法获取更新";
+"The current simulation can still work in the foreground, but background continuity is unavailable. Check Location access for WrapPin in Settings." = "当前模拟定位仍可在前台运行，但无法保证切换到其他 App 后持续。请到系统设置检查 WrapPin 的定位权限。";
+"WrapPin has not detected another VPN. This is a troubleshooting check, not a diagnosis." = "未检测到其他 VPN。此结果仅用于排障，不代表已经确定问题原因。";
+"Tunnel App" = "隧道跳转应用";
+"Selects the app to open when WrapPin cannot reach the paired iPhone." = "选择设备连接不可用时要打开的应用。";
+"If the paired iPhone is unreachable, WrapPin opens this app on Wi-Fi or mobile data. Turn on its tunnel yourself, then return to WrapPin. This only selects the app to open; it does not ensure that app's tunnel supports device pairing." = "Wi-Fi 或蜂窝网络下，若无法连接已配对的 iPhone，就打开所选应用。请自行开启隧道后返回 WrapPin。这里只决定跳转目标，不保证所选隧道支持设备配对连接。";
+"If the paired iPhone is unreachable, WrapPin asks LocalDevVPN to connect and return. If it does not return automatically, check its tunnel and come back to WrapPin." = "若无法连接已配对的 iPhone，WrapPin 会请求 LocalDevVPN 建立隧道并返回。若没有自动返回，请检查隧道状态，再手动回到 WrapPin。";
+"On Wi-Fi, WrapPin opens LocalDevVPN if the paired iPhone is unreachable. On mobile data, it uses LocalDevVPN's connect-and-return flow before continuing. If it does not return automatically, check its tunnel and come back to WrapPin." = "使用 Wi-Fi 时，若无法连接已配对的 iPhone，WrapPin 会打开 LocalDevVPN；使用蜂窝网络时，会先走 LocalDevVPN 建立隧道并返回的流程。若没有自动返回，请检查隧道后手动回到 WrapPin。";
+"WrapPin asks Shadowrocket to connect its VPN only when it cannot find the paired iPhone's device connection. Shadowrocket requires Include Route 10.7.0.1/32 turned on in its Settings. If mobile data fails, use Wi-Fi. WrapPin cannot inspect Shadowrocket's VPN switch." = "仅在找不到已配对 iPhone 的设备连接时，WrapPin 才会请求 Shadowrocket 开启 VPN。Shadowrocket 需要在“设置 → 其它”中开启“包含路由 10.7.0.1/32”；蜂窝网络失败时请改用 Wi-Fi。WrapPin 无法读取 Shadowrocket 的 VPN 开关状态。";
+"WrapPin asks Surge to start its selected configuration only when it cannot find the paired iPhone's device connection. Surge 5.23+ requires 10.7.0.1/32 in tun-included-routes and 10.7.0.1 = reflect in IP Rewrite. If mobile data fails, use Wi-Fi. WrapPin cannot inspect Surge's VPN switch." = "仅在找不到已配对 iPhone 的设备连接时，WrapPin 才会请求 Surge 启动当前配置。Surge 5.23+ 需要在 tun-included-routes 中加入 10.7.0.1/32，并在 IP Rewrite 中设置 10.7.0.1 = reflect；蜂窝网络失败时请改用 Wi-Fi。WrapPin 无法读取 Surge 的 VPN 开关状态。";
+"WrapPin asks Loon to turn on its VPN only when it cannot find the paired iPhone's device connection. Loon build 1007+ requires include-tun = 10.7.0.1/32 and an enabled plugin with 10.7.0.1 = reflect in IP Rewrite. If mobile data fails, use Wi-Fi. WrapPin cannot inspect Loon's VPN switch." = "仅在找不到已配对 iPhone 的设备连接时，WrapPin 才会请求 Loon 开启 VPN。Loon Build 1007+ 需要设置 include-tun = 10.7.0.1/32，并启用在 IP Rewrite 中声明 10.7.0.1 = reflect 的插件；蜂窝网络失败时请改用 Wi-Fi。WrapPin 无法读取 Loon 的 VPN 开关状态。";
+"Opening tunnel app" = "正在打开隧道应用";
+"Opening %@…" = "正在打开 %@…";
+"WrapPin asks %@ to turn on its VPN only when it cannot find the paired iPhone's device connection. Its configuration must send connections to 10.7.0.1 back to this iPhone; check the result in Connection Health. If mobile data fails, use Wi-Fi. WrapPin cannot inspect its VPN switch." = "仅在找不到已配对 iPhone 的设备连接时，WrapPin 才会请求 %@ 开启 VPN。它的配置需要把发往 10.7.0.1 的连接回送到本机，可在“连接检测”中查看结果；蜂窝网络失败时请改用 Wi-Fi。WrapPin 无法读取它的 VPN 开关状态。";
+"WrapPin opens Quantumult X when it cannot find the paired iPhone's device connection. Quantumult X has no link that turns on its VPN, so turn it on yourself and return to WrapPin. Its configuration must send connections to 10.7.0.1 back to this iPhone; check the result in Connection Health. If mobile data fails, use Wi-Fi." = "找不到已配对 iPhone 的设备连接时，WrapPin 会打开 Quantumult X。Quantumult X 没有开启 VPN 的链接，请手动开启后返回 WrapPin。它的配置需要把发往 10.7.0.1 的连接回送到本机，可在“连接检测”中查看结果；蜂窝网络失败时请改用 Wi-Fi。";
+"WrapPin opens sing-box when it cannot find the paired iPhone's device connection. sing-box has no link that turns on its VPN, so turn it on yourself and return to WrapPin. sing-box 1.12+ requires loopback_address set to 10.7.0.1 in its TUN inbound. If mobile data fails, use Wi-Fi." = "找不到已配对 iPhone 的设备连接时，WrapPin 会打开 sing-box。sing-box 没有开启 VPN 的链接，请手动开启后返回 WrapPin。sing-box 1.12+ 需要在 TUN 入站中把 loopback_address 设为 10.7.0.1；蜂窝网络失败时请改用 Wi-Fi。";
+"Turn on the tunnel in the selected app, then return to WrapPin." = "请在所选应用中手动开启隧道，然后返回 WrapPin。";
+"Wait for LocalDevVPN to connect and return. If it does not, return to WrapPin yourself." = "等待 LocalDevVPN 建立隧道并返回；若没有自动返回，请手动回到 WrapPin。";
+"Could not open the selected tunnel app. Check that it is installed and supports app links." = "无法打开所选隧道应用。请确认它已安装，并支持应用跳转链接。";
+"Get %@" = "安装 %@";
+"Open %@" = "打开 %@";
+"WrapPin has not found the paired iPhone's device connection yet." = "WrapPin 还没有找到这台已配对 iPhone 的设备连接。";
+"Make sure the selected app's tunnel is connected, then try again. Choose mobile data only when you're actually using 4G or 5G." = "请确认所选应用的隧道已连接，然后重试。只有确实在使用 4G/5G 时才选择蜂窝网络流程。";
+"Use Wi-Fi with %@" = "请连接 Wi-Fi 后使用 %@ 重试";
+"%@ may not provide the device connection WrapPin needs over mobile data. Connect to Wi-Fi, keep a compatible tunnel on, then return and try again." = "蜂窝网络下，%@ 可能无法建立 WrapPin 所需的设备连接。请连接 Wi-Fi，保持兼容隧道开启，再返回重试。";
+"Make sure the selected app's tunnel is connected, switch mobile data off briefly, then return to WrapPin." = "确认所选应用的隧道已连接，暂时关闭蜂窝数据，然后返回 WrapPin。";
+"Device Tunnel" = "设备隧道";
+"Check the selected tunnel app, then run the connection check or try starting the location again." = "请检查所选隧道应用，再运行连接检测或重新启动模拟定位。";
+"This checks the saved pairing record and whether the paired iPhone is reachable through a compatible device tunnel. It cannot inspect another app's VPN switch or change your location." = "这里检查保存的配对记录及能否通过兼容的设备隧道连接本机，无法读取其他应用的 VPN 开关，也不会更改位置。";
+"Another VPN may affect local device connections. Keep a compatible device tunnel enabled when starting a location session; a regular proxy alone may not work." = "其他 VPN 可能影响本机连接。启动定位会话时需要兼容的设备隧道，仅有普通代理可能无法使用。";
+"%@ on mobile data may not expose the device connection WrapPin needs. Use Wi-Fi if the connection check fails." = "蜂窝网络下，%@ 可能无法提供 WrapPin 所需的设备连接。若检测失败，请改用 Wi-Fi。";
+"Device tunnel reachability can only be checked on a physical iPhone." = "只能在实体 iPhone 上检测设备隧道连通性。";
+"The paired iPhone was announced, but its tunnel address was not reachable. Reconnect the selected tunnel and check its device and tunnel IP settings." = "已发现配对的 iPhone，但隧道地址无法连接。请重连所选隧道，并检查设备 IP 和隧道 IP 设置。";
+"A device announcement is visible, but it does not match the paired iPhone. Restart the selected tunnel and try again." = "已发现设备广播，但与配对的 iPhone 不匹配。请重启所选隧道后重试。";
+"This iPhone was not reachable through the device tunnel. Check that a compatible tunnel is connected. On mobile data, switch data off briefly and run the check again." = "无法通过设备隧道连接这台 iPhone。请确认兼容隧道已连接；若使用蜂窝网络，请暂时关闭蜂窝数据后再次检测。";
+"This iPhone was not reachable through the device tunnel. If you are using an external tunnel app on mobile data, connect to Wi-Fi and run the check again." = "无法通过设备隧道连接这台 iPhone。如果正通过蜂窝网络使用外部隧道应用，请连接 Wi-Fi 后重新检测。";
+"The pairing record matches this iPhone and it is reachable through the device tunnel. The iPhone verifies the pairing itself when a location session starts." = "配对记录与这台 iPhone 匹配，且可通过设备隧道连接。配对本身会在开始定位时由 iPhone 校验。";
+
+/* Status and map errors */
+"Dropped Pin" = "地图选点";
+"Selected from the map" = "从地图选择";
+"Entered Location" = "坐标位置";
+"Entered using coordinates" = "通过经纬度输入";
+"Finding nearby address…" = "正在查找附近地址…";
+"Address unavailable · %@" = "未找到详细地址 · %@";
+"Copy coordinates" = "复制坐标";
+"Coordinates copied" = "已复制坐标";
+"Not configured" = "尚未设置";
+"Pairing support has not been added yet." = "请先完成本机配对。";
+"The paired device is available." = "本机已配对，可以开始模拟定位。";
+"WrapPin is preparing the secure device session." = "正在准备安全连接。";
+"WrapPin is controlling the session." = "模拟定位正在运行。";
+"Enter latitude from −90 to 90 and longitude from −180 to 180." = "纬度请输入 −90 到 90，经度请输入 −180 到 180。";
+"No matching place found. You can also paste coordinates, such as 35.6586, 139.7454." = "没有找到匹配的地点。也可以直接粘贴坐标，例如 35.6586, 139.7454。";
+"Search is unavailable right now." = "暂时无法搜索地点，请稍后重试。";
+"Location details unavailable" = "暂无地点详情";
+"Allow Location access in Settings to show your real position." = "请在系统设置中允许定位权限，以显示真实位置。";
+"Your real location is not available yet." = "暂时无法获取真实位置，请稍后重试。";
+
+/* About and in-app guide */
+"Choose, test and move this iPhone’s reported location from one clean map." = "在一张地图上选择、测试和移动本机报告的位置。";
+"How it works" = "快速开始";
+"WrapPin is intended for location-based app development and testing on your own device." = "WrapPin 用于在你拥有并控制的设备上进行定位开发和测试。";
+"Pair this iPhone once." = "完成一次本机配对。";
+"Connect %@." = "连接 %@。";
+"Search, choose or drop a location." = "搜索地点，或直接在地图上选点。";
+"Start a fixed location or preview a walking route." = "开始固定位置模拟，或先预览步行路线。";
+"Search" = "搜索";
+"Find a place by name or enter latitude and longitude. Choosing a result also clears the search ready for the next one." = "按名称搜索地点，或直接输入经纬度。选择结果后，搜索框会自动清空。";
+"Tap the map" = "轻点地图";
+"Drop a precise pin anywhere on the map. The close button on its card clears that pin." = "轻点地图即可放置精确位置点，地点卡片上的关闭按钮可以清除该位置。";
+"Favourite" = "收藏";
+"Save the selected place for quick use later. Favourites can be renamed, reordered or removed from the saved-locations screen." = "收藏常用地点，之后可以重命名、调整顺序或删除。";
+"Favourites & history" = "收藏与历史";
+"Open saved favourites and recently used locations. Swipe an item to remove it." = "查看收藏和最近使用的位置，左滑可删除。";
+"Map controls" = "地图操作";
+"Current location" = "真实位置";
+"Fly back to this iPhone’s real location and return the map to north-up." = "回到本机真实位置，并将地图转回正北。";
+"Compass" = "指南针";
+"Appears when the map is rotated. It shows the map heading; tap it to face north again." = "旋转地图后会显示指南针，轻点即可恢复正北方向。";
+"Connection status" = "连接状态";
+"Shows whether WrapPin is ready, connecting or active. Tap it for pairing and connection details." = "显示本机是否已就绪、正在连接或模拟定位中。轻点可查看设备连接详情。";
+"Change appearance and map style, check the connection, manage pairing and view app information." = "调整外观和地图样式，检查连接、管理配对并查看 App 信息。";
+"Location control" = "模拟定位";
+"Start reporting the selected place as this iPhone’s location. %@ must be connected." = "将所选地点设为本机报告的位置。开始前必须连接 %@。";
+"Move an active location session to a newly selected place without restarting the whole connection flow." = "模拟定位运行时，可以直接切换到新地点，无需重新连接。";
+"Confirm before ending the active session and restoring this iPhone’s real location." = "结束模拟定位并恢复本机真实位置前会再次确认。";
+"Mobile-data guidance" = "蜂窝网络引导";
+"When using mobile data, temporarily turn it off when asked. WrapPin continues automatically once the local connection is available, and tells you when data can go back on." = "使用蜂窝网络时，请按提示暂时关闭蜂窝数据。建立本机连接后会自动继续，并提示何时可以重新开启。";
+"Interrupted-session recovery" = "中断恢复";
+"If WrapPin did not receive a normal end signal, the next launch offers to resume, reconnect briefly to restore the real location, or confirm that it is already back." = "如果上次没有正常结束，再次打开时可以继续任务、短暂重连以恢复真实位置，或确认真实位置已经恢复。";
+"Walking routes" = "步行路线";
+"Ask Apple Maps for walking routes from your current point to the selected destination before anything starts. When there are several, choose one on the card or tap it on the map." = "开始前，先通过 Apple 地图规划从当前位置到目的地的步行路线。有多条路线时，可在卡片上选择，或直接轻点地图上的路线。";
+"Choose how quickly the simulated location moves along the route." = "选择模拟位置沿路线移动的速度。";
+"Begin moving the reported location along the previewed route. The walk can continue while you use another app." = "让模拟位置沿预览路线移动；切换到其他 App 后仍可继续。";
+"Pause or Resume" = "暂停或继续";
+"Hold the current point on the route, then continue from exactly where it paused." = "将模拟位置停在当前路线点，之后可以从这里继续。";
+"After arrival, reverse the journey and walk back along the route." = "到达后沿原路线反向返回。";
+"Keep the active session and return to the map so you can choose another destination." = "保持当前连接并返回地图，选择新的目的地。";
+"Stop walking, clear the route and restore the real location. A confirmation helps prevent accidental stops." = "停止模拟步行、清除路线并恢复真实位置。操作前会再次确认。";
+"Setup & support" = "设置与帮助";
+"Pair this iPhone once so WrapPin can identify it through %@." = "只需配对一次，之后 WrapPin 即可通过 %@ 识别本机。";
+"Check pairing and the local connection without changing your location. You can also share a readable diagnostics report." = "检查配对和本机连接，不会修改当前位置。也可以复制便于阅读的诊断报告。";
+"View onboarding again without deleting your pairing, favourites, history or preferences." = "重新查看使用介绍，不会删除配对、收藏、历史记录或偏好设置。";
+"Erase the pairing record and all saved app choices, then return to onboarding. LocalDevVPN itself is not changed." = "删除配对记录和所有本地设置，然后返回首次使用页面；不会更改 LocalDevVPN。";
+
+/* Anonymous usage statistics */
+"Anonymous Statistics" = "匿名使用统计";
+"Shared" = "会发送";
+"Never Shared" = "绝不发送";
+"Storage and Control" = "存储与控制";
+"WrapPin sends only a small, fixed set of anonymous activity counts when sharing is enabled." = "开启后，WrapPin 只发送少量固定的匿名使用计数。";
+"Hashed random installation identifier" = "经过哈希处理的随机安装标识";
+"Approximate event time" = "大致事件时间";
+"App opened or returned to foreground" = "App 打开或回到前台";
+"App version and build" = "App 版本和构建号";
+"Introduction completed" = "完成首次使用介绍";
+"Connection help, retry and retry success counts" = "连接帮助、重试及重试成功次数";
+"Fixed failure stage, scheduler reason, operation and recovery category" = "固定的失败阶段、调度原因、操作和恢复类别";
+"Pairing completed" = "完成配对";
+"Fixed or walking session started" = "开始固定位置或步行模拟";
+"Active location updated" = "更新正在模拟的位置";
+"Locations or coordinates" = "位置或坐标";
+"Searches, favourites or history" = "搜索、收藏或历史记录";
+"Walking routes or destinations" = "步行路线或目的地";
+"Pairing records, PINs or device names" = "配对记录、PIN 或设备名称";
+"Diagnostics or raw error messages" = "诊断信息或错误原文";
+"Apple ID or personal details" = "Apple ID 或个人信息";
+"A random identifier is created for this installation and irreversibly hashed before it is sent. It is used only to estimate activity from participating installations." = "本次安装会生成一个随机标识，发送前会进行不可逆哈希处理，仅用于估算参与统计的安装数量。";
+"Turning sharing off immediately stops new reporting and removes the identifier from WrapPin. It cannot withdraw anonymous events already received by TelemetryDeck." = "关闭后会立即停止发送新数据，并删除本机标识；TelemetryDeck 已收到的匿名事件无法撤回。";
+"TelemetryDeck says it does not store IP addresses. Anonymous events may be retained for roughly 7–10 years, with no guaranteed exact deletion date." = "TelemetryDeck 表示不会存储 IP 地址。匿名事件可能保留约 7 至 10 年，无法保证准确删除日期。";
+"WrapPin uses a narrow first-party sender instead of an analytics SDK, so extra device metadata cannot be added automatically." = "WrapPin 没有集成分析 SDK，而是使用受限的内置发送模块，避免自动附带额外设备信息。";
+
+/* Native bridge errors */
+"WrapPin could not start its pairing engine." = "WrapPin 无法启动本机配对引擎。";
+"WrapPin could not open a local pairing connection." = "WrapPin 无法建立本机配对连接。";
+"WrapPin could not determine its pairing port." = "WrapPin 无法确定配对端口。";
+"The iPhone could not connect to WrapPin." = "iPhone 无法连接 WrapPin。";
+"WrapPin could not confirm stopping location simulation." = "WrapPin 无法确认停止模拟定位。";
+"The iPhone did not confirm stopping location simulation in time." = "iPhone 未能及时确认停止模拟定位。";
+"Simulation coordinate mode" = "模拟坐标方式";
+"GCJ-02 correction" = "GCJ-02 校正";
+"WGS84 unchanged" = "WGS84 原样";
+"Expand location details" = "展开位置详情";
+"Collapse location details" = "收起位置详情";
+"For mainland China, try GCJ-02 first. If the position is off, switch to WGS84." = "中国大陆可先试 GCJ-02；位置有偏差就切换 WGS84。";
+"Outside mainland China, try WGS84 first. If the position is off, switch to GCJ-02." = "中国大陆以外可先试 WGS84；位置有偏差就切换 GCJ-02。";
+"WrapPin %@ is available." = "WrapPin %@ 已发布。";
+"View release and download" = "查看版本并下载";
+"Dismiss update reminder" = "关闭更新提醒";
+"Close route preview" = "关闭路线预览";
+"View release %@" = "查看版本 %@";
+"WrapPin checks the latest public GitHub release when it opens. You can check again here. Location, pairing and diagnostic data are not sent with this request." = "WrapPin 启动时会检查 GitHub 上最新的正式版，也可在此手动重查。请求不会发送位置、配对或诊断数据。";
+"地图选点" = "地图选点";
+"模拟目标" = "模拟目标";
+"定位回调" = "定位回调";
+"数值距离" = "数值距离";
+"水平精度" = "水平精度";
+"回调时间" = "回调时间";
+"软件模拟标记" = "软件模拟标记";
+"定位精度调研" = "定位精度调研";
+"正在获取新的定位回调，最多等待 15 秒…" = "正在获取新的定位回调，最多等待 15 秒…";
+"使用独立定位读取器获取新的 Core Location 回调，关闭页面即清除。数值距离不能单独证明 Apple 地图蓝点的显示坐标。" = "使用独立定位读取器获取新的 Core Location 回调，关闭页面即清除。数值距离不能单独证明 Apple 地图蓝点的显示坐标。";
+"Switching modes updates the current simulated location immediately." = "切换后会立即更新当前模拟位置。";
+"Use Built-in Tunnel" = "使用内置隧道";
+"Built-in Tunnel" = "内置隧道";
+"Disconnected" = "未连接";
+"Start Built-in Tunnel" = "开启内置隧道";
+"Stop Built-in Tunnel" = "关闭内置隧道";
+"After allowing its VPN configuration once, WrapPin starts this local device tunnel for location sessions and stops it after a successful restore. A tunnel you start here stays on until you stop it. A compatible signing profile is required." = "首次允许添加 VPN 配置后，WrapPin 会在模拟定位时开启本机隧道，成功恢复真实位置后关闭。在这里手动开启的隧道会一直保持，直到你手动关闭。签名配置需要支持网络扩展。";
+"Built-in tunnel did not connect in time." = "内置隧道未能及时连接。";
+"WrapPin could not start its built-in tunnel." = "WrapPin 无法启动内置隧道。";
+"Starting built-in tunnel…" = "正在启动内置隧道…";
+"WrapPin is connecting its built-in device tunnel." = "WrapPin 正在连接内置设备隧道。";
+"Check that WrapPin's built-in tunnel is connected, then try again. If you are using mobile data, follow the mobile data steps below." = "确认 WrapPin 的内置隧道已连接后重试。如果正在使用蜂窝数据，请按下方步骤操作。";
+"Keep the built-in tunnel connected, switch mobile data off briefly, then return to WrapPin." = "保持内置隧道连接，暂时关闭蜂窝数据，然后返回 WrapPin。";
+"WrapPin uses its built-in device tunnel. If another VPN is active, stop it before testing this tunnel." = "WrapPin 正在使用内置设备隧道。测试前请先关闭其他 VPN。";
+"Built-in VPN" = "内置 VPN";
+"Disconnecting" = "断开中";
+"Allow WrapPin's built-in VPN" = "允许 WrapPin 添加内置 VPN";
+"The first location session asks to add a VPN configuration; WrapPin then starts its local device tunnel automatically." = "首次模拟定位时，系统会询问是否允许添加 VPN 配置；之后 WrapPin 会自动启动本机设备隧道。";
+"Allow WrapPin to add its built-in VPN when prompted." = "系统提示时，允许 WrapPin 添加内置 VPN。";
+"WrapPin can use this record with its built-in device tunnel." = "内置设备隧道连接后，WrapPin 可以使用这份配对记录。";
+"Start reporting the selected place. WrapPin starts its built-in tunnel automatically." = "将选中的地点报告为这台 iPhone 的位置。WrapPin 会自动启动内置隧道。";
+"Pair this iPhone once so WrapPin can identify it through its built-in tunnel." = "配对本机一次，WrapPin 即可通过内置隧道识别它。";
+"Erase the pairing record and all saved app choices, then return to onboarding. Existing VPN configurations remain in iOS Settings." = "清除配对记录和本机设置，然后返回首次使用引导。已有 VPN 配置仍保留在 iOS 设置中。";
+"Allow WrapPin's built-in VPN when prompted." = "系统提示时允许添加 WrapPin 内置 VPN。";
+"This clears the pairing record and local app settings, then shows onboarding again. VPN configurations remain in iOS Settings." = "这会清除配对记录与本机设置，然后重新显示首次使用引导。VPN 配置仍保留在 iOS 设置中。";
+"Use Built-in Tunnel for Location Sessions" = "模拟定位时使用内置隧道";
+"Start Tunnel" = "开启隧道";
+"Stop Tunnel" = "关闭隧道";
+"Tunnel" = "隧道";
+"WrapPin starts the tunnel when a location session needs it and stops it after a successful restore. A tunnel started here stays on until you stop it. iOS may ask you to allow a VPN configuration the first time." = "模拟定位需要时，WrapPin 会启动隧道；成功恢复真实位置后会关闭。在这里手动开启的隧道会保持连接，直到你手动关闭。首次使用时，iOS 可能会请求添加 VPN 配置。";
+"Needs Attention" = "需要处理";
+"Addresses" = "地址";
+"Local Address" = "本机地址";
+"Peer Address" = "对端地址";
+"Edit Local Address" = "修改本机地址";
+"The default address matches this build's existing tunnel. Change only the local IPv4 address if another tool needs a different one. The peer stays at 10.7.0.1. Changes take effect the next time the tunnel starts." = "默认地址沿用已验证的隧道设置。仅当其他工具需要不同的本机地址时才修改；对端地址保持 10.7.0.1。修改会在下次开启隧道时生效。";
+"How It Works" = "使用说明";
+"The tunnel routes only the paired iPhone's 10.7.0.1 connection. Other traffic keeps using your normal network. iOS allows one active VPN at a time, so starting this tunnel may disconnect another VPN." = "隧道只处理连接已配对 iPhone 的 10.7.0.1 流量；其他流量继续走原有网络。iOS 同时只能启用一个 VPN，开启本隧道可能会断开其他 VPN。";
+"The app and its tunnel extension both need signing profiles that allow Packet Tunnel. If iOS rejects the VPN configuration, check the signed installation and the VPN entry in iPhone Settings." = "App 和内置扩展的签名配置都必须允许 Packet Tunnel。若 iOS 拒绝 VPN 配置，请检查签名后的安装包，以及 iPhone 设置中的 VPN 条目。";
+"Local IPv4/CIDR" = "本机 IPv4/CIDR";
+"Restore Default Address" = "恢复默认地址";
+"For example, 10.7.0.2/30" = "例如 10.7.0.2/30";
+"Use an IPv4 address with a prefix, such as 10.7.0.2/30. Do not use the peer address 10.7.0.1." = "请输入带前缀的 IPv4 地址，例如 10.7.0.2/30。不要使用对端地址 10.7.0.1。";
+"Enter a valid local IPv4 address and prefix. It must differ from 10.7.0.1." = "请输入有效的本机 IPv4 地址和前缀，且不能与 10.7.0.1 相同。";
+"VPN Configuration Disabled" = "VPN 配置已关闭";
+"Built-in tunnel did not connect in time. Check the VPN configuration and signing permissions, then try again." = "内置隧道连接超时。请检查 VPN 配置和签名权限后重试。";
+"iOS still keeps this VPN configuration disabled. Open Settings > General > VPN & Device Management > VPN, enable WrapPin, then try again. If it cannot be enabled, check both signing profiles." = "iOS 仍将这条 VPN 配置保持关闭。请到“设置 → 通用 → VPN 与设备管理 → VPN”启用 WrapPin 后重试；若无法启用，请检查 App 和扩展的两份签名配置。";
+"The VPN configuration changed. Close this page and try again." = "VPN 配置已发生变化。请关闭本页后重试。";
+"Could not start the built-in tunnel (%@). Check VPN approval and signing permissions, then try again." = "无法开启内置隧道（%@）。请检查 VPN 授权和签名权限后重试。";
+"iOS could not read or save the VPN configuration. Check VPN approval and the app and extension signing profiles, then try again." = "iOS 无法读取或保存 VPN 配置。请检查 VPN 授权，以及 App 和扩展的签名配置后重试。";
+
+/* Session interruption and bounded location writes */
+"The iPhone did not confirm the selected location in time." = "iPhone 未在规定时间内确认所选位置，请检查设备通道后重试。";
+"The iPhone did not confirm updating the location in time." = "iPhone 未在规定时间内确认位置更新，请检查设备通道后重试。";
+"This is the last location you set, not confirmation that it is still active." = "这是上次设置的位置，不代表当前仍在生效。";
+"Resuming the previous session…" = "正在继续上次的模拟…";
+
+/* Optional background location indicator */
+"Reduce Background Location Indicator" = "减少后台定位指示器";
+"Background Location Indicator" = "后台定位指示器";
+"Location Authorization" = "定位授权";
+"While Using the App" = "使用 App 期间";
+"Always" = "始终";
+"Denied" = "已拒绝";
+"Restricted" = "受限制";
+"Open iOS Settings" = "打开系统设置";
+"Always access has not been granted. If the upgrade prompt does not appear or you previously declined it, open iOS Settings and choose Always. The indicator remains visible until access is granted." = "尚未获得“始终”定位权限。如果升级提示没有出现，或你之前拒绝过升级，请打开系统设置选择“始终”。授权前仍会显示定位指示器。";
+"Optional and off by default. Enabling requires Always location access to hide the blue location indicator while keeping a simulation active in the background. iOS may periodically remind you that WrapPin uses location in the background. Coordinates received for background keep-alive are never saved or uploaded." = "可选功能，默认关闭。开启后需要“始终”定位权限，用于在后台保持模拟时不显示蓝色定位指示器。iOS 可能会定期提醒 WrapPin 在后台使用位置。后台保持收到的坐标不会保存或上传。";
+"Turning this off restores the indicator but cannot revoke Always access. You can change access back to While Using the App in iOS Settings." = "关闭后恢复显示指示器，但 App 无法撤回“始终”权限。你可以在系统设置中改回“使用 App 期间”。";
+"Location Indicator" = "定位指示器";
+"Hide While Active" = "运行时隐藏";
+"Show While Active" = "运行时显示";
+"The indicator status reflects WrapPin's requested behavior during background keep-alive. iOS controls its final appearance." = "指示器状态表示 WrapPin 在后台保持时请求的显示方式，最终显示由 iOS 决定。";
+
+/* Upstream acknowledgement in Settings */
+"WrapPin is based on earlier [Roam Control](https://github.com/seanhowarthdev/Roam-Control) source releases by Sean Howarth. Thank you for sharing the original project." = "WrapPin 基于 Sean Howarth 早期公开的 [Roam Control](https://github.com/seanhowarthdev/Roam-Control) 源码开发，感谢原作者的分享。";
+
+/* Tunnel handoff and compatibility */
+"This setting chooses which app WrapPin opens for tunnel setup; it does not limit which apps are compatible. Other VPN or proxy apps can also be used if they provide a correctly configured device tunnel. Enable their tunnel manually first." = "此设置用于选择自动跳转的应用，不限制可使用的代理软件。其他代理或 VPN 软件只要已正确配置兼容的设备隧道，也可手动开启后直接使用。";
+
+/* App Shortcuts */
+"Shortcuts" = "快捷指令";
+"Simulate Favourite Place" = "模拟收藏地点";
+"Simulate Favourite" = "模拟收藏地点";
+"Simulate ${place}" = "模拟${place}";
+"Favourite Place" = "收藏地点";
+"Opens WrapPin and starts simulating a saved favourite place on this iPhone." = "打开 WrapPin，并在这台 iPhone 上开始模拟一个已收藏的地点。";
+"Starting %@. Check WrapPin for the connection." = "正在开始模拟“%@”，可在 WrapPin 中查看连接状态。";
+"Stop and Restore Real Location" = "停止并恢复真实位置";
+"Opens WrapPin, stops the running simulation or restores the real location after an interrupted one, and waits for the result." = "打开 WrapPin，停止正在进行的模拟，或在模拟意外中断后恢复真实位置，并等待结果。";
+"The real location is restored." = "已恢复真实位置。";
+"No simulation is running." = "当前没有进行中的模拟。";
+"Open WrapPin and finish setup first." = "请先打开 WrapPin 完成设置。";
+"Pair this iPhone in WrapPin first." = "请先在 WrapPin 中配对这台 iPhone。";
+"This favourite place is no longer saved in WrapPin." = "这个收藏地点已不在 WrapPin 中。";
+"A simulation was interrupted. Choose to restore or continue it in WrapPin first." = "有一次模拟意外中断，请先在 WrapPin 中选择恢复或继续。";
+"A route simulation is running. Stop it in WrapPin first." = "正在进行路线模拟，请先在 WrapPin 中停止。";
+"WrapPin is busy with another location action. Try again when it finishes." = "WrapPin 正在处理另一个定位操作，请在完成后重试。";
+"The real location could not be restored. Check WrapPin for details." = "未能恢复真实位置，请在 WrapPin 中查看详情。";
+"Restoring is still in progress. Check WrapPin for the result." = "仍在恢复中，请在 WrapPin 中查看结果。";
+"WrapPin adds two ready-made shortcuts to the Shortcuts app. Nothing needs to be installed." = "WrapPin 会在“快捷指令”App 中自动提供两条现成的快捷指令，无需另外安装。";
+"Choose a saved favourite when it runs. WrapPin opens and starts simulating that place with the coordinate mode last used there." = "运行时选择一个收藏地点。WrapPin 会打开并开始模拟该地点，坐标模式沿用这个地点上次的选择。";
+"Stops the running simulation, or restores the real location after an interrupted one, and reports the result." = "停止正在进行的模拟，或在模拟意外中断后恢复真实位置，并告知结果。";
+"Before You Start" = "使用前";
+"Pair this iPhone and save at least one favourite place." = "请先完成配对，并至少收藏一个地点。";
+"WrapPin opens while a shortcut runs. If the device connection is unavailable, it may also open the selected tunnel app." = "运行快捷指令时会打开 WrapPin；如果设备连接不可用，还可能打开所选的隧道应用。";
+"If a simulation was interrupted, choose to restore or continue it in WrapPin before starting a new one." = "如果有模拟意外中断，请先在 WrapPin 中选择恢复或继续，再开始新的模拟。";
+"Automation" = "自动化";
+"In the Shortcuts app, open Automation, create a personal automation such as Arrive, Leave or Time of Day, then add a WrapPin action." = "在“快捷指令”App 中打开“自动化”，新建“到达”“离开”或“特定时间”等个人自动化，然后添加 WrapPin 的操作。";
+"Siri" = "Siri";
+"Say “Simulate a favourite with %@” or “Restore my real location with %@”." = "可以说“用%@模拟收藏地点”或“用%@恢复真实位置”。";
+"Opens WrapPin's page in the Shortcuts app, where both shortcuts can be run or added to an automation." = "打开“快捷指令”App 中的 WrapPin 页面，可在那里运行这两条快捷指令或把它们加入自动化。";
+
+/* Overseas search */
+"Search overseas places or coordinates" = "搜索海外地点或输入坐标";
+"Overseas" = "海外";
+"Domestic" = "国内";
+"Overseas search" = "海外搜索";
+"Switches between domestic and overseas place search" = "在国内和海外地点搜索之间切换";
+"This iPhone has reached today's overseas search limit. You can paste coordinates instead." = "这台 iPhone 今天的海外搜索次数已用完，可以改为直接粘贴坐标。";
+"Overseas search could not be reached. In mainland China it may need a proxy; you can also paste coordinates instead." = "无法连接海外搜索服务。在中国大陆可能需要开启代理才能使用，也可以直接粘贴坐标。";
+"Overseas search is unavailable right now. You can paste coordinates instead." = "海外搜索暂时不可用，可以改为直接粘贴坐标。";
+"No overseas place found. Try the local or English name, or paste coordinates." = "没有找到海外地点。可以试试当地语言或英文名称，或直接粘贴坐标。";
+"House number" = "门牌";
+"Street" = "街道";
+"City" = "城市";
+"Region" = "地区";
+"Country" = "国家";
+"Approximate" = "大致位置";
+"Dismisses this message" = "关闭此提示";
+
+/* iOS 26 computer pairing */
+"Import an RPPairing file" = "导入 RPPairing 配对文件";
+"Import RPPairing File" = "导入 RPPairing 文件";
+"Paste RPPairing from Clipboard" = "从剪贴板粘贴 RPPairing";
+"Could Not Import Pairing File" = "无法导入配对文件";
+"Create a pairing file on your computer" = "在电脑上生成配对文件";
+"Download idevice_pair" = "下载 idevice_pair";
+"On iOS 26, create an RPPairing file with idevice_pair on your computer, then import it here." = "iOS 26 需要先用电脑上的 idevice_pair 生成 RPPairing 配对文件，再到这里导入。";
+"On iOS 26, use idevice_pair on a computer once to create a Remote pairing file. The next screen explains how to import it." = "iOS 26 需要用电脑上的 idevice_pair 完成一次远程配对，生成配对文件。下一页会说明如何导入。";
+"Download idevice_pair on your Mac, Windows or Linux computer." = "在 Mac、Windows 或 Linux 电脑上下载 idevice_pair。";
+"Connect this iPhone by USB, unlock it and tap Trust when asked." = "用 USB 连接这台 iPhone，解锁后按提示轻点“信任”。";
+"Select this iPhone in idevice_pair, choose Remote pairing (RPPairing), then create and save the file." = "在 idevice_pair 中选择这台 iPhone，选择 Remote pairing（RPPairing），然后生成并保存文件。";
+"Transfer the file to this iPhone, save it in Files, then tap Import RPPairing File above." = "把文件传到这台 iPhone，保存到“文件”App，然后轻点上方的“导入 RPPairing 文件”。";
+"Choose Remote pairing, not Lockdown. A SideStore .mobiledevicepairing file is not a substitute for an RPPairing file." = "请选择 Remote pairing，不要选择 Lockdown。SideStore 使用的 .mobiledevicepairing 文件不能代替 RPPairing 文件。";
+"Import this iPhone's RPPairing file created with idevice_pair on your computer." = "导入通过电脑上的 idevice_pair 为这台 iPhone 生成的 RPPairing 文件。";
+"Copy the XML contents of your RPPairing file, then try pasting again." = "请先复制 RPPairing 文件中的 XML 内容，再尝试粘贴。";
+"The pairing file could not be opened. Save it in Files and try importing it again." = "无法打开配对文件。请先把文件保存到“文件”App，再尝试导入。";
+"Stop the current session before changing its pairing file." = "请先停止当前会话，再更换配对文件。";
+"That file is not a valid property list." = "这个文件不是有效的属性列表文件。";
+"That is not a valid RPPairing file." = "这不是有效的 RPPairing 配对文件。";
+"This is a Lockdown pairing file. In idevice_pair on your computer, choose Remote pairing (RPPairing), create a new file, and import it here." = "这是 Lockdown 配对文件。请在电脑上的 idevice_pair 中选择 Remote pairing（RPPairing），重新生成文件后导入。";
+"This RPPairing file is missing its device identity. Create a new Remote pairing file with idevice_pair and import it again." = "这个 RPPairing 文件缺少设备身份信息。请用 idevice_pair 重新生成 Remote pairing 文件，再次导入。";
+"The pairing file's public and private keys do not match." = "配对文件中的公钥和私钥不匹配。";
+"The generated pairing identity was not valid." = "生成的配对身份信息无效。";
+"The stored pairing record could not be read." = "无法读取已保存的配对记录。";
+"The pairing record could not be stored securely (Keychain error %d)." = "无法安全保存配对记录（钥匙串错误 %d）。";
+"Connect this device by USB, unlock it and tap Trust when asked." = "用 USB 连接这台 设备，解锁后按提示轻点“信任”。";
+"Import this device's RPPairing file created with idevice_pair on your computer." = "导入通过电脑上的 idevice_pair 为这台 设备 生成的 RPPairing 文件。";
+"Pair This Device" = "配对这台 设备";
+"Pair this device" = "配对本机";
+"Select this device in idevice_pair, choose Remote pairing (RPPairing), then create and save the file." = "在 idevice_pair 中选择这台 设备，选择 Remote pairing（RPPairing），然后生成并保存文件。";
+"Set Up This Device" = "开始设置本机";
+"Set up device" = "设置本机";
+"Transfer the file to this device, save it in Files, then tap Import RPPairing File above." = "把文件传到这台 设备，保存到“文件”App，然后轻点上方的“导入 RPPairing 文件”。";
+"On iOS 18–26, use idevice_pair on a computer once to create a Remote pairing file. The next screen explains how to import it." = "iOS 18–26 需要用电脑上的 idevice_pair 完成一次远程配对，生成配对文件。下一页会说明如何导入。";
+"On iOS 18–26, create an RPPairing file with idevice_pair on your computer, then import it here." = "iOS 18–26 需要先用电脑上的 idevice_pair 生成 RPPairing 配对文件，再到这里导入。";
+"Show Details" = "展开详情";
+"Hide Details" = "收起详情";
+"Map Controls" = "地图控制";
+"Hide Controls" = "收起控制面板";
+"Show Controls" = "显示控制面板";
+
+// Custom walking routes
+"A route needs at least two different points with valid latitude and longitude." = "路线至少需要两个不同的点，且经纬度必须有效。";
+"Add" = "添加";
+"Add route point" = "添加路线点";
+"Choose GPX segment" = "选择 GPX 轨迹段";
+"Choose a valid GPX file containing a track segment or route with at least two points." = "请选择有效的 GPX 文件，包含至少两个点的轨迹段或路线。";
+"Custom route destination" = "自定义路线终点";
+"Custom route start to destination" = "自定义起点至终点";
+"Custom walking route" = "自定义步行路线";
+"Delete route point" = "删除路线点";
+"Import GPX" = "导入 GPX";
+"Importing GPX…" = "正在导入 GPX…";
+"Move point earlier" = "将路线点前移";
+"Move point later" = "将路线点后移";
+"Preview Route" = "预览路线";
+"Route calculation and GPX processing stay on this device. Map tiles may still need an internet connection." = "路线计算和 GPX 处理均在本机完成。地图显示仍可能需要网络连接。";
+"Segment %lld · %lld points" = "轨迹段 %lld · %lld 个点";
+"Tap the map in order: start, waypoints, then destination. Points are joined directly without following roads." = "在地图上依次点选起点、途经点和终点。各点直接连线，不会自动沿道路规划。";
+"Undo last point" = "撤销最后一点";
+"Use Add route point to enter coordinates without tapping the map." = "可使用“添加路线点”输入坐标，无需点选地图。";
+"Use a GPX file smaller than 5 MB with at most 10,000 points." = "请使用不超过 5 MB、最多包含 10,000 个点的 GPX 文件。";
+"Waypoint %lld" = "途经点 %lld";
+"GPX coordinates use WGS84 by default." = "GPX 坐标默认使用 WGS84。";
+"Edit Route" = "编辑路线";
+"Coordinate mode" = "坐标模式";
+"Clear all route points?" = "清空全部路线点？";
+"Clear Route" = "清空路线";
+
+// Search-based route point editing
+"Add waypoint" = "添加途经点";
+"Adds this place to the route" = "将此地点加入路线";
+"Choose a place to add to the route" = "选择要加入路线的地点";
+"Choose destination" = "选择终点";
+"Choose route start" = "选择起点";
+"Enter a place name or address, then choose a result. You can also paste coordinates. Place search requires an internet connection." = "输入地点名称或地址，再从结果中选择。也可以粘贴坐标。地点搜索需要网络连接。";
+"Map point" = "地图选点";
+"Replace route point" = "更换路线点";
+"Search for a place or address" = "搜索地点或地址";
+"Search to set the start, destination and waypoints, or tap the map in order. Points are joined directly without following roads." = "搜索设置起点、终点和途经点，也可依次点选地图。各点直接连线，不自动沿道路规划。";
+"Searches for a replacement route point" = "搜索并更换此路线点";
+"Use the route list to search for a start, destination or waypoint without tapping the map." = "可在路线列表中搜索起点、终点或途经点，无需点选地图。";
+"Undo route edit" = "撤销上次修改";
+
+// Route editor usability review
+"Choose at least two different route points to preview." = "请先选择至少两个不同的路线点。";
+"Discard Changes" = "放弃修改";
+"Discard route changes?" = "放弃本次路线修改？";
+"Ending at %@" = "终点：%@";
+"Keep Editing" = "继续编辑";
+"Route point actions" = "路线点操作";
+"Route points" = "路线点";
+"Show route point" = "在地图上查看此点";
+"Route options" = "路线选项";
+"Search or tap the map. Points connect directly." = "搜索或点选地图，各点直接连线。";
+"Route needs attention" = "无法使用这条路线";
+
+"Add this point" = "添加这个点";
+
+"Edit route" = "编辑路线";
+
+"Move the map to position the crosshair" = "移动地图，将十字中心对准所需位置";
+
+"Pick on map" = "地图选点";
+
+"Expand route panel" = "展开路线面板";
+
+"Collapse route panel" = "收起路线面板";
+
+"Route panel handle" = "面板拖动条";
+
+"Reorder route point" = "长按拖动排序";
+
+"Move the map to position the pin" = "移动地图，将图钉尖端对准所需位置";
+
+"Full panel" = "大屏展开";
+
+"Half panel" = "半展开";
+
+"Compact panel" = "已收起";
+
+"Opens place search" = "打开地点搜索";
+
+"Search for a place, or tap the map to choose one." = "搜索地点，或轻点地图选取位置。";
+
+"Clear all route points" = "清空全部路线点";
+
+"This removes every route point. Use Undo last change to restore them." = "这会移除整条路线的所有地点。清空后可通过“撤销上次修改”恢复。";
+
+"Tap the map to select a point" = "轻点地图选择位置";
+
+"Tap elsewhere to change the selected point" = "已选中，轻点其他位置可更换";
+
+"Selected point" = "已选位置";
+
+"Removes only this point" = "仅移除这个地点";
+
+"Points connect with straight lines in order. Hold the right handle to reorder." = "地点按顺序直线连接，长按右侧手柄可调整顺序。";
+"Routes follow roads through each point in order. Hold the right handle to reorder." = "路线按顺序沿道路规划经过各点，长按右侧手柄可调整顺序。";
+"Route style" = "规划方式";
+"Straight line" = "直线连接";
+"Planning road route…" = "正在规划道路…";
+"Road routing supports up to %lld waypoints. Switch to Straight line for longer tracks." = "道路规划最多支持 %lld 个路线点，更长轨迹请切换为直线连接。";
+
+"Custom route" = "自定义路线";
+
+"Movement type" = "移动方式";
+
+"On foot" = "步行";
+
+"By car" = "驾车";
+
+"Simulation speed" = "模拟速度";
+
+"First, choose the start" = "第一步：选择起点";
+
+"Next, choose the destination" = "第二步：选择终点";
+
+"Add a waypoint before the destination" = "添加途经点（插入终点前）";
+
+"Set as start" = "设为起点";
+
+"Set as destination" = "设为终点";
+
+"Start route simulation" = "开始路线模拟";
+
+"Simulating route" = "路线模拟中";
+
+"Route paused" = "路线已暂停";
+
+"Starting route simulation…" = "正在启动路线模拟…";
+
+"Preparing route" = "正在准备路线";
+
+"Follow route back" = "沿原路线返回";
+
+"Your location follows these points at the selected speed." = "位置将按所选速度沿路线点移动。";
+
+/* Saved custom routes */
+"Favourite Routes" = "收藏路线";
+"Rename Route" = "重命名路线";
+"Route name" = "路线名称";
+"Give this saved route a name that is easy to recognise." = "给这条收藏路线起一个好记的名字。";
+"Clear all favourite routes?" = "清空所有收藏路线？";
+"Clear Favourite Routes" = "清空收藏路线";
+"Every favourite custom route will be removed. Your saved places and history will be kept." = "所有收藏的自定义路线都会被移除，已收藏地点和历史记录不受影响。";
+"Loads this custom route" = "加载这条自定义路线";
+"Remove route from favourites" = "取消收藏路线";
+"Save route to favourites" = "收藏整条路线";
+"%lld points · %.1f km/h · %@" = "%lld 个点 · %.1f 公里/小时 · %@";
+
+/* Recent search queries */
+"Recent searches" = "最近搜索";
+"Clear recent searches" = "清空最近搜索";
+"Searches for this place again" = "再次搜索这个地点";
+"Remove recent search" = "删除这条搜索记录";
