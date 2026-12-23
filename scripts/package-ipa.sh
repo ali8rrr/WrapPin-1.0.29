@@ -76,6 +76,7 @@ package() {
         -archivePath "${archive}" \
         -derivedDataPath "${BUILD_DIR}/DerivedData" \
         CODE_SIGNING_ALLOWED=NO \
+        ENABLE_PREVIEWS=NO \
         -quiet
 
     check_identity "${app}"
