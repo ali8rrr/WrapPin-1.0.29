@@ -13,10 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <strong>English</strong>
-</p>
-
-<p align="center">
   <strong>Current release:</strong> 1.0.29 (Build 108) · <strong>Minimum:</strong> iOS/iPadOS 18.0
 </p>
 
